@@ -2,3 +2,5 @@ My name is JhansiVeni.
 I am btech student.
 My branch is CSE AIML.
 I live in AndhraPradesh,India.
+I am learning Git and Python.
+
